@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\homework1127\611\source\main.cpp(7,13): warning C4101: 'e': 未參考的區域變數
+  p.2.vcxproj -> C:\homework1127\611\611\x64\Debug\p.2.exe

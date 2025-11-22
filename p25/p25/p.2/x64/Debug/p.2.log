@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\n1271\OneDrive\桌面\homework1127\p25\source\main.cpp(6,6): warning C4326: 'main' 的傳回類型應該是 'int'，而非 'void'
+C:\Users\n1271\OneDrive\桌面\homework1127\p25\source\main.cpp(8,9): warning C4101: 'a': 未參考的區域變數
+  p.2.vcxproj -> C:\Users\n1271\OneDrive\桌面\homework1127\p25\p25\x64\Debug\p.2.exe
